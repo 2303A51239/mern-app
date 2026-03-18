@@ -1,1 +1,4 @@
-# mern-app
+
+# MERN App
+
+CI/CD Pipeline Project
